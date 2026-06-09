@@ -1,0 +1,27 @@
+.cursor-dot{
+    position: fixed;
+    width: 6px; height: 6px;
+    background: #f5f1eb;
+    border-radius: 50%;
+    pointer-events: none;
+    z-index: 10000;
+}
+
+.cursor-glow{
+    position: fixed;
+    width: 500px; height: 500px;
+    background: #f5f1eb;
+    border-radius: 50%;
+    pointer-events: none;
+    z-index: 1;
+    background: radial-gradient(
+        circle,
+        rgba(86, 13, 117, 0.475),
+        rgba(91, 3, 135, 0.271),
+        transparent 60%
+    );
+    filter: blur(60px);
+    opacity: 0.9;
+}
+
+
